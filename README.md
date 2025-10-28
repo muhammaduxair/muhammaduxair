@@ -40,7 +40,7 @@ I love creating tools that merge **intelligence, design, and usability**, making
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=muhammaduxair&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=muhammaduxair&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://streak-stats.demolab.com?user=muhammaduxair&theme=tokyonight&hide_border=true" width="48%" />
 </p>
 
 <p align="center">
@@ -52,7 +52,7 @@ I love creating tools that merge **intelligence, design, and usability**, making
 ## 🏆 Achievements & Highlights
 
 - 🧩 Built multiple AI-driven projects from scratch  
-- 🚀 Founder of an AI SaaS product, [CoinInsight.ai](https://coininsight.ai)  
+- 🚀 Founder of an AI-powered product, [CoinInsight.ai](https://coininsight.ai)  
 - 💬 Active learner of **Agentic AI** and autonomous systems  
 - 🌏 Working remotely with international teams  
 - 💭 Passionate about **startups**, **AI innovation**, and **collaboration**
