@@ -22,7 +22,7 @@ I believe in learning by building, every project I create is a step closer to so
 
 ### 🤖 Machine Learning & AI
 `TensorFlow` · `XGBoost` · `Scikit-learn` · `NumPy` · `Pandas`  
-Time-Series Forecasting · Predictive Modeling · NLP · AI Agents
+`Time-Series Forecasting` · `Predictive Modeling` · `NLP` · `AI Agents`
 
 ### ☁️ DevOps & Cloud
 `AWS` · `Docker` · `Nginx` · `CI/CD` · `Cloudflare` · `Firebase` · `GitHub Actions`
