@@ -1,38 +1,42 @@
 # 👋 Hi, I'm Muhammad Uzair
 
-I'm a **self-taught AI and Full-Stack Developer**, driven by a mission to build products that create real impact.  
-I believe in learning by building, every project I create is a step closer to something valuable.
+I'm a **self-taught AI and Full-Stack Developer** passionate about building intelligent software that solves real-world problems. I believe the best way to learn is by building, and every project is an opportunity to grow as an engineer and entrepreneur.
 
 ---
 
 ## 🚀 About Me
 
-- 🧠 **Founder of [CoinInsight.ai](https://coininsight.ai)**, an AI-powered crypto insight and forecasting platform for traders and analysts.  
-- 💡 Built several startups, some failed, all taught me resilience and real-world experience.  
-- 🌍 Currently working remotely with a **US-based tech company** as an AI and full-stack developer.  
-- 📚 Learned everything through self-study, hands-on projects, and a never-ending passion for tech and innovation.  
+- 🧠 AI and Full-Stack Developer with a passion for building scalable products.
+- 💡 Built multiple software products and startups, each providing valuable real-world experience.
+- 🌍 Currently working remotely with a **US-based tech company** as an AI and Full-Stack Developer.
+- 📚 Self-taught through years of hands-on development, continuous learning, and curiosity.
+- 🚀 Passionate about transforming ideas into polished, production-ready products.
 
 ---
 
 ## 🧩 Technical Expertise
 
 ### 💻 Full-Stack Development
-`React` · `Next.js` · `Node.js` · `Express.js` · `Hono.js` · `TypeScript` · `JavaScript`  
-`Tailwind CSS` · `Framer Motion` · `MongoDB` · `REST API` · `GraphQL`
 
-### 🤖 Machine Learning & AI
-`TensorFlow` · `XGBoost` · `Scikit-learn` · `NumPy` · `Pandas`  
-`Time-Series Forecasting` · `Predictive Modeling` · `NLP` · `AI Agents`
+`Tanstack` · `React` · `Next.js` · `Node.js` · `Express.js` · `Hono.js` · `TypeScript` · `JavaScript`  
+`Tailwind CSS` · `Framer Motion` · `MongoDB` · `PostgreSQL` · `REST API` · `GraphQL`
 
-### ☁️ DevOps & Cloud
-`AWS` · `Docker` · `Nginx` · `CI/CD` · `Cloudflare` · `Firebase` · `GitHub Actions`
+### 🤖 Artificial Intelligence & Machine Learning
+
+`TensorFlow` · `Scikit-learn` · `XGBoost` · `NumPy` · `Pandas`  
+`LLMs` · `AI Agents` · `Agentic Workflows` · `Predictive Modeling` · `Time-Series Forecasting` · `NLP`
+
+### ☁️ Cloud & DevOps
+
+`AWS` · `Docker` · `Cloudflare` · `GitHub Actions` · `CI/CD` · `Nginx` · `Firebase`
 
 ---
 
 ## 🌱 My Mission
 
-I’m on a lifelong journey to **build startups that use AI to empower people** and simplify decision-making through data.  
-I love creating tools that merge **intelligence, design, and usability**, making complex systems accessible.
+My goal is to build products that combine **AI, thoughtful design, and great user experiences** to help people make better decisions and accomplish more with technology.
+
+I'm especially interested in creating intelligent software that is practical, accessible, and delivers real value.
 
 ---
 
@@ -49,20 +53,20 @@ I love creating tools that merge **intelligence, design, and usability**, making
 
 ---
 
-## 🏆 Achievements & Highlights
+## 🏆 Highlights
 
-- 🧩 Built multiple AI-driven projects from scratch  
-- 🚀 Founder of an AI-powered product, [CoinInsight.ai](https://coininsight.ai)  
-- 💬 Active learner of **Agentic AI** and autonomous systems  
-- 🌏 Working remotely with international teams  
-- 💭 Passionate about **startups**, **AI innovation**, and **collaboration**
+- 🚀 Built multiple AI and full-stack applications from the ground up.
+- 🤖 Experienced in developing AI-powered systems, automation tools, and intelligent workflows.
+- 💬 Passionate about Agentic AI, Large Language Models, and modern software architecture.
+- 🌏 Collaborated with international teams on production software.
+- 📖 Lifelong learner who enjoys exploring emerging technologies and turning ideas into reality.
 
 ---
 
 ## 🤝 Let's Connect
 
-I’m always open to collaborating on ambitious projects or joining forces with visionary founders.
+I'm always open to collaborating on innovative projects, contributing to open source, or connecting with fellow developers and founders.
 
-🌍 [LinkedIn](https://linkedin.com/in/uzairbhayya)  
-✉️ uzairbhayya@gmail.com
+🌍 **LinkedIn:** https://linkedin.com/in/uzairbhayya
 
+✉️ **Email:** uzairbhayya@gmail.com
